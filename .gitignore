@@ -1,0 +1,10 @@
+venv/
+venv_deepface/
+venv_gemini/
+__pycache__/
+*.pyc
+.env
+models/
+*.h5
+*.pkl
+.DS_Store
