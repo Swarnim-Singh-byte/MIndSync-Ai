@@ -1,0 +1,92 @@
+[
+  {
+    "student": "Swarnim",
+    "mood": "focused",
+    "topic": "Physics",
+    "duration_min": 30,
+    "quiz_score": 80,
+    "timestamp": "2026-04-25T22:51:55.983647",
+    "xp_earned": 28
+  },
+  {
+    "student": "Sankalp",
+    "mood": "happy",
+    "topic": "Python basics",
+    "duration_min": 30,
+    "quiz_score": 0,
+    "timestamp": "2026-04-25T22:58:41.379243",
+    "xp_earned": 20
+  },
+  {
+    "student": "Sankalp",
+    "mood": "sad",
+    "topic": "deepface",
+    "duration_min": 30,
+    "quiz_score": 0,
+    "timestamp": "2026-04-25T23:05:53.937778",
+    "xp_earned": 20
+  },
+  {
+    "student": "swarn",
+    "mood": "focused",
+    "topic": "photosynthesis",
+    "duration_min": 30,
+    "quiz_score": 0,
+    "timestamp": "2026-04-26T15:14:20.518005",
+    "xp_earned": 20
+  },
+  {
+    "student": "swarnim",
+    "mood": "focused",
+    "topic": "python lists",
+    "duration_min": 30,
+    "quiz_score": 0,
+    "timestamp": "2026-04-26T18:13:07.707219",
+    "xp_earned": 20
+  },
+  {
+    "student": "swarnim",
+    "mood": "focused",
+    "topic": "python lists",
+    "duration_min": 30,
+    "quiz_score": 0,
+    "timestamp": "2026-04-26T18:16:36.022309",
+    "xp_earned": 20
+  },
+  {
+    "student": "Sanky",
+    "mood": "focused",
+    "topic": "Python lists",
+    "duration_min": 30,
+    "quiz_score": 0,
+    "timestamp": "2026-04-26T19:53:14.935893",
+    "xp_earned": 20
+  },
+  {
+    "student": "Aman ",
+    "mood": "focused",
+    "topic": "python function",
+    "duration_min": 30,
+    "quiz_score": 0,
+    "timestamp": "2026-04-27T23:16:57.100662",
+    "xp_earned": 20
+  },
+  {
+    "student": "Aman",
+    "mood": "focused",
+    "topic": "python function",
+    "duration_min": 30,
+    "quiz_score": 0,
+    "timestamp": "2026-04-28T10:24:42.985535",
+    "xp_earned": 20
+  },
+  {
+    "student": "Aswadh",
+    "mood": "sad",
+    "topic": "linear Regression",
+    "duration_min": 30,
+    "quiz_score": 0,
+    "timestamp": "2026-04-28T11:46:11.498009",
+    "xp_earned": 20
+  }
+]
