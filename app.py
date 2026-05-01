@@ -6,6 +6,7 @@
 # ============================================================
 
 import gradio as gr
+import speech_recognition as sr
 from mood_engine import get_final_mood
 from explainer import explain_topic, generate_quiz
 from break_system import suggest_break, get_student_stats, save_session
@@ -28,6 +29,31 @@ MOOD_THEMES = {
 # ─────────────────────────────────────────────────────────────
 # BACKEND
 # ─────────────────────────────────────────────────────────────
+def transcribe_audio(audio_path):
+    if not audio_path:
+        return ""
+    
+    r = sr.Recognizer()
+    try:
+        # Gradio with format='wav' should provide a compatible WAV file
+        with sr.AudioFile(audio_path) as source:
+            audio_data = r.record(source)
+            text = r.recognize_google(audio_data)
+            return text
+    except Exception as e:
+        print(f"Audio transcription error: {e}")
+        return ""
+
+def transcribe_to_textbox(audio_path, current_text):
+    if not audio_path:
+        return current_text
+    new_text = transcribe_audio(audio_path)
+    if new_text:
+        if current_text:
+            return f"{current_text.strip()} {new_text}"
+        return new_text
+    return current_text
+
 def run_study_session(student_name, feeling_text, topic, interests, wpm_str, bsr_str):
     if not topic.strip():
         return "⚠️ Please enter a topic.", "", "—", "", ""
@@ -111,46 +137,90 @@ def load_dashboard(student_name):
 # CSS
 # ─────────────────────────────────────────────────────────────
 CSS = """
-@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
-* { font-family: 'Nunito', sans-serif !important; }
-body { transition: background 1.2s ease; }
-.gradio-container { max-width: 880px !important; margin: auto !important; padding: 0 1rem !important; }
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
+
+* { font-family: 'Outfit', sans-serif !important; }
+body { transition: background 1.2s cubic-bezier(0.4, 0, 0.2, 1); }
+
+.gradio-container { max-width: 900px !important; margin: auto !important; padding: 2rem 1rem !important; }
+
+/* Main Banner with Glassmorphism */
 #mood-banner {
-    background: #1E88E5; border-radius: 18px; padding: 1.8rem 2.2rem;
-    margin-bottom: 1.4rem; color: white; box-shadow: 0 6px 32px #90CAF9;
-    transition: background 0.9s ease, box-shadow 0.9s ease;
+    background: linear-gradient(135deg, rgba(30, 136, 229, 0.9), rgba(66, 165, 245, 0.95)); 
+    border-radius: 24px; padding: 2.5rem 3rem;
+    margin-bottom: 2rem; color: white; 
+    box-shadow: 0 10px 40px rgba(30, 136, 229, 0.25), inset 0 1px 0 rgba(255,255,255,0.2);
+    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    transition: all 0.9s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative; overflow: hidden; border: 1px solid rgba(255,255,255,0.1);
 }
-#mood-banner h1 { font-size:2rem !important; font-weight:900 !important;
-    margin:0 0 .3rem !important; color:white !important; }
-#mood-banner p { margin:0 !important; opacity:.88; font-size:1rem; }
-#mood-pill {
-    display:inline-block; padding:6px 18px; border-radius:20px;
-    font-weight:700; font-size:15px; background:#E3F2FD; color:#0D47A1;
-    border:2px solid #1E88E5; transition:all 0.7s ease; margin-top:4px;
+#mood-banner::before {
+    content: ''; position: absolute; top: -50%; left: -50%; width: 200%; height: 200%;
+    background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 60%);
+    transform: rotate(30deg); pointer-events: none;
 }
+#mood-banner h1 { font-size: 2.8rem !important; font-weight: 800 !important; letter-spacing: -0.03em;
+    margin: 0 0 .5rem !important; color: white !important; text-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+#mood-banner p { margin: 0 !important; opacity: .9; font-size: 1.15rem; font-weight: 400; letter-spacing: 0.01em; }
+
+/* Glass Tracker Boxes */
 .tracker-box {
-    background:#F8F8F8; border-radius:12px; padding:12px 8px; text-align:center;
-    border-top:3px solid #1E88E5; transition:border-color 0.8s ease;
+    background: rgba(255, 255, 255, 0.6); border-radius: 16px; padding: 18px 12px; text-align: center;
+    border-top: 4px solid #1E88E5; 
+    box-shadow: 0 4px 20px rgba(0,0,0,0.03), inset 0 1px 0 rgba(255,255,255,0.8);
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    border-left: 1px solid rgba(255,255,255,0.4); border-right: 1px solid rgba(255,255,255,0.4);
 }
+.tracker-box:hover { transform: translateY(-4px); box-shadow: 0 10px 25px rgba(0,0,0,0.06); background: rgba(255, 255, 255, 0.8); }
+
 #tracker-bar {
-    height:6px; border-radius:4px; background:#1E88E5; width:0%;
-    transition:width 0.5s ease, background 0.8s ease; margin:6px 0 16px;
+    height: 8px; border-radius: 8px; background: linear-gradient(90deg, #1E88E5, #42A5F5); width: 0%;
+    transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1), background 0.8s ease; margin: 12px 0 24px;
+    box-shadow: 0 2px 10px rgba(30, 136, 229, 0.3);
 }
-button.lg {
-    background:linear-gradient(135deg,#1E88E5,#42A5F5) !important;
-    color:white !important; border:none !important; border-radius:14px !important;
-    font-size:16px !important; font-weight:800 !important; width:100% !important;
-    padding:.9rem !important; box-shadow:0 4px 18px #90CAF9 !important;
-    transition:transform 0.15s, box-shadow 0.3s !important;
+
+/* Pill badge */
+#mood-pill {
+    display: inline-block; padding: 8px 26px; border-radius: 30px;
+    font-weight: 700; font-size: 16px; background: rgba(227, 242, 253, 0.85); color: #0D47A1;
+    border: 2px solid rgba(30, 136, 229, 0.4); backdrop-filter: blur(6px);
+    box-shadow: 0 4px 15px rgba(30, 136, 229, 0.1);
+    transition: all 0.7s cubic-bezier(0.4, 0, 0.2, 1); margin-top: 8px;
 }
-button.lg:hover { transform:translateY(-2px) !important; }
+
+/* Beautiful Inputs */
 input[type=text], textarea {
-    border-radius:11px !important; border:1.5px solid #E0E0E0 !important;
+    border-radius: 14px !important; border: 1.5px solid rgba(220, 220, 220, 0.9) !important;
+    background: rgba(255, 255, 255, 0.85) !important;
+    padding: 14px 18px !important; font-size: 15px !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.01) !important;
 }
 input[type=text]:focus, textarea:focus {
-    border-color:#1E88E5 !important; box-shadow:0 0 0 3px #BBDEFB !important;
+    border-color: #1E88E5 !important; background: #ffffff !important;
+    box-shadow: 0 0 0 4px rgba(30, 136, 229, 0.15), inset 0 2px 4px rgba(0,0,0,0.01) !important; 
+    transform: translateY(-1px);
 }
-label { font-weight:700 !important; font-size:14px !important; }
+
+/* Primary Button Animation */
+button.primary {
+    background: linear-gradient(135deg, #1E88E5 0%, #1565C0 100%) !important;
+    color: white !important; border: none !important; border-radius: 16px !important;
+    font-size: 17px !important; font-weight: 700 !important; letter-spacing: 0.02em !important;
+    padding: 1.1rem 2rem !important; 
+    box-shadow: 0 8px 25px rgba(30, 136, 229, 0.3), inset 0 1px 0 rgba(255,255,255,0.2) !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+button.primary:hover { 
+    transform: translateY(-3px) scale(1.01) !important; 
+    box-shadow: 0 14px 30px rgba(30, 136, 229, 0.4), inset 0 1px 0 rgba(255,255,255,0.3) !important; 
+}
+button.primary:active { transform: translateY(1px) !important; }
+
+/* Subtle Typography Polish */
+label { font-weight: 600 !important; font-size: 14.5px !important; color: #444 !important; margin-bottom: 6px !important; letter-spacing: 0.01em; }
+.markdown-text { line-height: 1.7 !important; color: #333 !important; }
 """
 
 # ─────────────────────────────────────────────────────────────
@@ -327,11 +397,28 @@ with gr.Blocks(title="MindSync AI", css=CSS) as app:
     with gr.Tab("📚 Study"):
 
         student_name = gr.Textbox(label="Your Name", placeholder="e.g. Swarn")
-        feeling      = gr.Textbox(label="How are you feeling right now?",
-                                  placeholder="e.g. exhausted and confused...")
-        topic        = gr.Textbox(label="What do you want to learn?",
-                                  placeholder="e.g. Python lists, Photosynthesis...")
+        
+        with gr.Row():
+            feeling = gr.Textbox(label="How are you feeling right now? (Type)",
+                                      placeholder="e.g. exhausted and confused...", scale=2)
+            voice_audio = gr.Audio(sources=["microphone"], type="filepath", format="wav", label="Or say how you feel (Voice)", scale=1)
+
+        with gr.Row():
+            topic = gr.Textbox(label="What do you want to learn? (Type)",
+                               placeholder="e.g. Python lists, Photosynthesis...", scale=2)
+            voice_topic = gr.Audio(sources=["microphone"], type="filepath", format="wav", label="Or say the topic (Voice)", scale=1)
         interests    = gr.CheckboxGroup(choices=ALL_INTERESTS, label="Your Interests")
+        
+        voice_audio.change(
+            fn=transcribe_to_textbox,
+            inputs=[voice_audio, feeling],
+            outputs=[feeling]
+        )
+        voice_topic.change(
+            fn=transcribe_to_textbox,
+            inputs=[voice_topic, topic],
+            outputs=[topic]
+        )
 
         # Live display
         gr.HTML("""
