@@ -120,26 +120,8 @@ def _fallback_explanation(topic, mood, interests, strategy):
     opening = tone_open.get(mood, "")
     return (
         f"{opening}"
-        f"**{topic}** — think of it like organizing {interest}'s crew roster. "
-        f"Each member has a position, and you can add, remove, or check on any of them.\n\n"
-        f"**How it works:**\n"
-        f"1. You define a collection of items in a specific order.\n"
-        f"2. Each item has a position (index) starting from 0.\n"
-        f"3. You can read, add, remove, or change any item using that index.\n\n"
-        f"**Example:**\n"
-        f"```python\n"
-        f"crew = ['Luffy', 'Zoro', 'Nami', 'Sanji']\n"
-        f"print(crew[0])      # 'Luffy' — index 0 is first\n"
-        f"crew.append('Robin') # adds Robin to the end\n"
-        f"crew.remove('Nami')  # removes Nami\n"
-        f"print(len(crew))    # 4 — how many members\n"
-        f"```\n\n"
-        f"**Common mistakes:**\n"
-        f"- Forgetting that indexing starts at 0, not 1\n"
-        f"- Trying to access an index that doesn't exist (IndexError)\n"
-        f"- Modifying a list while looping through it\n\n"
-        f"**Remember:** Lists are ordered, mutable, and can hold any data type.\n\n"
-        f"You just learned something real. Keep going. 💪"
+        f"**{topic}** — I'm really sorry, but I couldn't fetch the detailed explanation for this topic right now. "
+        f"Please check your Groq API key or try again later. 💪"
     )
 
 

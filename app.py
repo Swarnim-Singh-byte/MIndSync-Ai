@@ -19,7 +19,7 @@ from core.face_mood import detect_face_mood
 from core.mood_engine import get_final_mood
 from core.explainer import explain_topic, generate_quiz
 from core.break_system import suggest_break, get_student_stats, save_session
-
+from core.transcriber import transcribe_audio
 ALL_INTERESTS = [
     "Naruto", "Attack on Titan", "Dragon Ball Z", "One Piece",
     "Harry Potter", "Marvel", "DC Comics", "Minecraft",
@@ -490,8 +490,10 @@ function _writeToGradioTextbox(elemId, value) {
         if(g("kr5")) g("kr5").innerHTML=badge(wpm>65,            wpm+"wpm");
     }
     var poll=setInterval(function(){
-        var ta=document.getElementById("kt-textarea");
-        if(!ta||!g("kt-wpm")||ready) return;
+        var wrapper=document.getElementById("kt-textarea");
+        if(!wrapper||!g("kt-wpm")||ready) return;
+        var ta = wrapper.querySelector("textarea") || wrapper.querySelector("input");
+        if(!ta) return;
         ready=true; clearInterval(poll);
         ta.addEventListener("keydown",function(e){
             var now=Date.now(),gap=now-KT.last;
@@ -524,10 +526,18 @@ with gr.Blocks(title="MindSync AI", css=CSS) as app:
     with gr.Tab("📚 Study"):
 
         student_name = gr.Textbox(label="Your Name", placeholder="e.g. Swarn")
-        feeling      = gr.Textbox(
-            label="How are you feeling right now?",
-            placeholder="e.g. exhausted and confused...",
-        )
+        with gr.Row():
+            feeling = gr.Textbox(
+                label="How are you feeling right now?",
+                placeholder="e.g. exhausted and confused...",
+                scale=2
+            )
+            feeling_audio = gr.Audio(
+                sources=["microphone"], 
+                type="filepath", 
+                label="🎤 Or speak how you feel", 
+                scale=1
+            )
         face_frame = gr.Image(
             sources=["webcam"],
             type="numpy",
@@ -539,10 +549,18 @@ with gr.Blocks(title="MindSync AI", css=CSS) as app:
             value="🎥 Start webcam to detect emotion continuously",
             interactive=False,
         )
-        topic = gr.Textbox(
-            label="What do you want to learn?",
-            placeholder="e.g. Python lists, Photosynthesis...",
-        )
+        with gr.Row():
+            topic = gr.Textbox(
+                label="What do you want to learn?",
+                placeholder="e.g. Python lists, Photosynthesis...",
+                scale=2
+            )
+            topic_audio = gr.Audio(
+                sources=["microphone"], 
+                type="filepath", 
+                label="🎤 Or speak the topic", 
+                scale=1
+            )
         interests = gr.CheckboxGroup(choices=ALL_INTERESTS, label="Your Interests")
 
         gr.HTML("""
@@ -614,6 +632,18 @@ with gr.Blocks(title="MindSync AI", css=CSS) as app:
             # results = (mood_display, explanation, break_msg, mood, color_js)
             # Return results + topic_val for topic_state
             return results + (topic_val,)
+
+        feeling_audio.stop_recording(
+            fn=transcribe_audio,
+            inputs=[feeling_audio],
+            outputs=[feeling]
+        )
+        
+        topic_audio.stop_recording(
+            fn=transcribe_audio,
+            inputs=[topic_audio],
+            outputs=[topic]
+        )
 
         run_btn.click(
             fn=run_and_store,

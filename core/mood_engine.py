@@ -39,7 +39,7 @@ except ImportError:
 
 # ── Groq client ──────────────────────────────────────────────
 try:
-    _groq_client = Groq(api_key=os.getenv("GROQ_API_KEY"))
+    _groq_client = Groq(api_key=os.environ.get("GROQ_API_KEY", ""))
     _api_available = True
     print("✓ Groq API client initialized")
 except Exception as e:

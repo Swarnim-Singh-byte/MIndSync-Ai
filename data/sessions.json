@@ -205,5 +205,41 @@
     "quiz_score": 0,
     "timestamp": "2026-05-03T18:16:31.157075",
     "xp_earned": 20
+  },
+  {
+    "student": "madhav",
+    "mood": "focused",
+    "topic": " Photosynthesis",
+    "duration_min": 45,
+    "quiz_score": 0,
+    "timestamp": "2026-05-03T20:39:37.196834",
+    "xp_earned": 20
+  },
+  {
+    "student": "madhav",
+    "mood": "happy",
+    "topic": " Photosynthesis",
+    "duration_min": 40,
+    "quiz_score": 0,
+    "timestamp": "2026-05-03T20:50:45.134544",
+    "xp_earned": 20
+  },
+  {
+    "student": "madhav",
+    "mood": "happy",
+    "topic": "python list",
+    "duration_min": 40,
+    "quiz_score": 0,
+    "timestamp": "2026-05-03T21:00:24.546389",
+    "xp_earned": 20
+  },
+  {
+    "student": "madhav",
+    "mood": "focused",
+    "topic": " photosynthesis",
+    "duration_min": 45,
+    "quiz_score": 0,
+    "timestamp": "2026-05-03T21:09:33.451075",
+    "xp_earned": 20
   }
 ]

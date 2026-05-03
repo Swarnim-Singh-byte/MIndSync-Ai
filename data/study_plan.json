@@ -1,0 +1,6062 @@
+{
+  "subject": "physics",
+  "topics": [
+    "thermodynamics"
+  ],
+  "weak_topics": [
+    "Newton law"
+  ],
+  "exam_date": "2026-10-5",
+  "daily_hours": 2.0,
+  "preferred_time": "evening",
+  "learning_style": "practice problems",
+  "days_left": 155,
+  "created_at": "2026-05-03",
+  "schedule": {
+    "2026-05-03": {
+      "date": "2026-05-03",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-04": {
+      "date": "2026-05-04",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-05": {
+      "date": "2026-05-05",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-06": {
+      "date": "2026-05-06",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-07": {
+      "date": "2026-05-07",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-08": {
+      "date": "2026-05-08",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-09": {
+      "date": "2026-05-09",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-10": {
+      "date": "2026-05-10",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-11": {
+      "date": "2026-05-11",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-12": {
+      "date": "2026-05-12",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-13": {
+      "date": "2026-05-13",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-14": {
+      "date": "2026-05-14",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-15": {
+      "date": "2026-05-15",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-16": {
+      "date": "2026-05-16",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-17": {
+      "date": "2026-05-17",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-18": {
+      "date": "2026-05-18",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-19": {
+      "date": "2026-05-19",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-20": {
+      "date": "2026-05-20",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-21": {
+      "date": "2026-05-21",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-22": {
+      "date": "2026-05-22",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-23": {
+      "date": "2026-05-23",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-24": {
+      "date": "2026-05-24",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-25": {
+      "date": "2026-05-25",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-26": {
+      "date": "2026-05-26",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-27": {
+      "date": "2026-05-27",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-28": {
+      "date": "2026-05-28",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-29": {
+      "date": "2026-05-29",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-30": {
+      "date": "2026-05-30",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-05-31": {
+      "date": "2026-05-31",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-01": {
+      "date": "2026-06-01",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-02": {
+      "date": "2026-06-02",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-03": {
+      "date": "2026-06-03",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-04": {
+      "date": "2026-06-04",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-05": {
+      "date": "2026-06-05",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-06": {
+      "date": "2026-06-06",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-07": {
+      "date": "2026-06-07",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-08": {
+      "date": "2026-06-08",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-09": {
+      "date": "2026-06-09",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-10": {
+      "date": "2026-06-10",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-11": {
+      "date": "2026-06-11",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-12": {
+      "date": "2026-06-12",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-13": {
+      "date": "2026-06-13",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-14": {
+      "date": "2026-06-14",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-15": {
+      "date": "2026-06-15",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-16": {
+      "date": "2026-06-16",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-17": {
+      "date": "2026-06-17",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-18": {
+      "date": "2026-06-18",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-19": {
+      "date": "2026-06-19",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-20": {
+      "date": "2026-06-20",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-21": {
+      "date": "2026-06-21",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-22": {
+      "date": "2026-06-22",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-23": {
+      "date": "2026-06-23",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-24": {
+      "date": "2026-06-24",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-25": {
+      "date": "2026-06-25",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-26": {
+      "date": "2026-06-26",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-27": {
+      "date": "2026-06-27",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-28": {
+      "date": "2026-06-28",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-29": {
+      "date": "2026-06-29",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-06-30": {
+      "date": "2026-06-30",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-01": {
+      "date": "2026-07-01",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-02": {
+      "date": "2026-07-02",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-03": {
+      "date": "2026-07-03",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-04": {
+      "date": "2026-07-04",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-05": {
+      "date": "2026-07-05",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-06": {
+      "date": "2026-07-06",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-07": {
+      "date": "2026-07-07",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-08": {
+      "date": "2026-07-08",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-09": {
+      "date": "2026-07-09",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-10": {
+      "date": "2026-07-10",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-11": {
+      "date": "2026-07-11",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-12": {
+      "date": "2026-07-12",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-13": {
+      "date": "2026-07-13",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-14": {
+      "date": "2026-07-14",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-15": {
+      "date": "2026-07-15",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-16": {
+      "date": "2026-07-16",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-17": {
+      "date": "2026-07-17",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-18": {
+      "date": "2026-07-18",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-19": {
+      "date": "2026-07-19",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-20": {
+      "date": "2026-07-20",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-21": {
+      "date": "2026-07-21",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-22": {
+      "date": "2026-07-22",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-23": {
+      "date": "2026-07-23",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-24": {
+      "date": "2026-07-24",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-25": {
+      "date": "2026-07-25",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-26": {
+      "date": "2026-07-26",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-27": {
+      "date": "2026-07-27",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-28": {
+      "date": "2026-07-28",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-29": {
+      "date": "2026-07-29",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-30": {
+      "date": "2026-07-30",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-07-31": {
+      "date": "2026-07-31",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-01": {
+      "date": "2026-08-01",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-02": {
+      "date": "2026-08-02",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-03": {
+      "date": "2026-08-03",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-04": {
+      "date": "2026-08-04",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-05": {
+      "date": "2026-08-05",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-06": {
+      "date": "2026-08-06",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-07": {
+      "date": "2026-08-07",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-08": {
+      "date": "2026-08-08",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-09": {
+      "date": "2026-08-09",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-10": {
+      "date": "2026-08-10",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-11": {
+      "date": "2026-08-11",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-12": {
+      "date": "2026-08-12",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-13": {
+      "date": "2026-08-13",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-14": {
+      "date": "2026-08-14",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-15": {
+      "date": "2026-08-15",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-16": {
+      "date": "2026-08-16",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-17": {
+      "date": "2026-08-17",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-18": {
+      "date": "2026-08-18",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-19": {
+      "date": "2026-08-19",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-20": {
+      "date": "2026-08-20",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-21": {
+      "date": "2026-08-21",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-22": {
+      "date": "2026-08-22",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-23": {
+      "date": "2026-08-23",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-24": {
+      "date": "2026-08-24",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-25": {
+      "date": "2026-08-25",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-26": {
+      "date": "2026-08-26",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-27": {
+      "date": "2026-08-27",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-28": {
+      "date": "2026-08-28",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-29": {
+      "date": "2026-08-29",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-30": {
+      "date": "2026-08-30",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-08-31": {
+      "date": "2026-08-31",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-01": {
+      "date": "2026-09-01",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-02": {
+      "date": "2026-09-02",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-03": {
+      "date": "2026-09-03",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-04": {
+      "date": "2026-09-04",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-05": {
+      "date": "2026-09-05",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-06": {
+      "date": "2026-09-06",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-07": {
+      "date": "2026-09-07",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-08": {
+      "date": "2026-09-08",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-09": {
+      "date": "2026-09-09",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-10": {
+      "date": "2026-09-10",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-11": {
+      "date": "2026-09-11",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-12": {
+      "date": "2026-09-12",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-13": {
+      "date": "2026-09-13",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-14": {
+      "date": "2026-09-14",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-15": {
+      "date": "2026-09-15",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-16": {
+      "date": "2026-09-16",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-17": {
+      "date": "2026-09-17",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-18": {
+      "date": "2026-09-18",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-19": {
+      "date": "2026-09-19",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-20": {
+      "date": "2026-09-20",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-21": {
+      "date": "2026-09-21",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-22": {
+      "date": "2026-09-22",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-23": {
+      "date": "2026-09-23",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-24": {
+      "date": "2026-09-24",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-25": {
+      "date": "2026-09-25",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-26": {
+      "date": "2026-09-26",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-27": {
+      "date": "2026-09-27",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-28": {
+      "date": "2026-09-28",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-29": {
+      "date": "2026-09-29",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-09-30": {
+      "date": "2026-09-30",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-10-01": {
+      "date": "2026-10-01",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-10-02": {
+      "date": "2026-10-02",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-10-03": {
+      "date": "2026-10-03",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    },
+    "2026-10-04": {
+      "date": "2026-10-04",
+      "sessions": [
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        },
+        {
+          "topic": "thermodynamics",
+          "duration_min": 25,
+          "is_weak": false,
+          "completed": false,
+          "score": null
+        }
+      ],
+      "total_min": 100,
+      "preferred_time": "evening",
+      "style_tip": "Jump straight into problems \u2014 learn by doing.",
+      "mood": null,
+      "completed": false,
+      "rescheduled": false
+    }
+  }
+}
