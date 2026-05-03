@@ -1,0 +1,1 @@
+"""Core MindSync AI modules."""
