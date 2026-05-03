@@ -8,10 +8,7 @@ from groq import Groq
 
 # ── API SETUP ───────────────────────────────────────────────
 api_key = os.getenv("GROQ_API_KEY")
-if not api_key:
-    raise RuntimeError("GROQ_API_KEY is required")
-
-client = Groq(api_key=api_key)
+client = Groq(api_key=api_key) if api_key else None
 
 
 # ============================================================
@@ -19,6 +16,9 @@ client = Groq(api_key=api_key)
 # ============================================================
 
 def explain_topic(topic, mood, tone, interests, level="high school"):
+    if client is None:
+        return fallback_explanation(topic, mood, interests)
+
     print("🚀 USING API")
     return call_api_explainer(topic, mood, tone, interests)
 
@@ -29,14 +29,18 @@ def explain_topic(topic, mood, tone, interests, level="high school"):
 
 def call_api_explainer(topic, mood, tone, interests):
 
+    if client is None:
+        return fallback_explanation(topic, mood, interests)
+
     interest = interests[0] if interests else "something interesting"
 
-    response = client.chat.completions.create(
-        model="llama-3.1-8b-instant",
-        messages=[
-            {
-                "role": "system",
-                "content": f"""
+    try:
+        response = client.chat.completions.create(
+            model="llama-3.1-8b-instant",
+            messages=[
+                {
+                    "role": "system",
+                    "content": f"""
 You are an expert teacher.
 
 Teach in this structure:
@@ -49,16 +53,18 @@ Teach in this structure:
 Adapt tone to mood: {mood}
 Keep it simple and clear.
 """
-            },
-            {
-                "role": "user",
-                "content": f"Explain {topic} using {interest}"
-            }
-        ],
-        max_tokens=400
-    )
+                },
+                {
+                    "role": "user",
+                    "content": f"Explain {topic} using {interest}"
+                }
+            ],
+            max_tokens=400
+        )
 
-    return response.choices[0].message.content.strip()
+        return response.choices[0].message.content.strip()
+    except Exception:
+        return fallback_explanation(topic, mood, interests)
 
 
 # ============================================================

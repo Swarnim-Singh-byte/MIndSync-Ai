@@ -88,5 +88,32 @@
     "quiz_score": 0,
     "timestamp": "2026-04-28T11:46:11.498009",
     "xp_earned": 20
+  },
+  {
+    "student": "Aman",
+    "mood": "happy",
+    "topic": "DSA",
+    "duration_min": 30,
+    "quiz_score": 0,
+    "timestamp": "2026-05-01T10:56:18.670059",
+    "xp_earned": 20
+  },
+  {
+    "student": "Aman",
+    "mood": "sad",
+    "topic": "DSA",
+    "duration_min": 30,
+    "quiz_score": 0,
+    "timestamp": "2026-05-01T10:57:15.330348",
+    "xp_earned": 20
+  },
+  {
+    "student": "Aman",
+    "mood": "focused",
+    "topic": "cloudstorage",
+    "duration_min": 30.0,
+    "quiz_score": 0,
+    "timestamp": "2026-05-01T19:52:55.706293",
+    "xp_earned": 20
   }
 ]
